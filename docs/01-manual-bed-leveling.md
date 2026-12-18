@@ -10,6 +10,7 @@ Before relying on automatic bed mesh compensation, mechanically leveling (trammi
 
 * **Dial Indicator (Analog or Digital)**
 * **3D-Printed Toolhead Mount:** Print the [Creality K2 Plus Bed Leveling Adapter (Printables #1366545)](https://printables.com) and mount your dial indicator securely onto the printhead.
+
 * **Fluidd Web Interface:** Open Fluidd in your browser (`http://<K2-PLUS-IP>`) to enter exact X, Y, and Z coordinates under the **Toolhead** panel.
 
 ### ⚠️ Mandatory Clearance Modification (Nozzle Wiper Collision)
