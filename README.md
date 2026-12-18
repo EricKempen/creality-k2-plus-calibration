@@ -5,6 +5,7 @@ A step-by-step hardware and slicer calibration workflow for the **Creality K2 Pl
 * **Printer:** Creality K2 Plus (Firmware `1.1.8.0`)
 * **Hotend / Nozzle:** Genuine E3D ObXidian™ High Flow Nozzle Assembly (`0.4 mm` & `0.6 mm`)
 * **Slicer:** Creality Print (`v7.3.3.6441+`)
+* **Slicer Presets:** [Download Creality Print Profiles (`profiles/`)](profiles/)
 
 ---
 
@@ -67,7 +68,19 @@ Create a dedicated filament profile (`Save As`) before starting. Perform the bui
 
 ---
 
-## 3. Reference Values: E3D ObXidian 0.4 mm vs. 0.6 mm
+## 3. Reference Photos (0.4 mm E3D ObXidian HF — Hyper PLA)
+
+| Flow Rate Pass 1 (`-5` Selected) | Flow Rate Pass 2 (`-3` Selected → `0.90`) |
+| :---: | :---: |
+| ![Flow Rate Pass 1](images/04mm-flow-rate-pass1.jpg) | ![Flow Rate Pass 2](images/04mm-flow-rate-pass2.jpg) |
+
+| Pressure Advance Pattern (`0.020` Selected) | Retraction Length Test (`0.5 mm` Selected) |
+| :---: | :---: |
+| ![Pressure Advance Pattern](images/04mm-pressure-advance-pattern.jpg) | ![Retraction Length Test](images/04mm-retraction-test.jpg) |
+
+---
+
+## 4. Reference Values: E3D ObXidian 0.4 mm vs. 0.6 mm
 
 | Parameter | ObXidian 0.4 mm (Calibrated — Hyper PLA) | ObXidian 0.6 mm (Starting Targets — PLA) | Notes for 0.6 mm |
 | :--- | :--- | :--- | :--- |
@@ -82,7 +95,7 @@ Create a dedicated filament profile (`Save As`) before starting. Perform the bui
 
 ---
 
-## 4. Material Safe Limits (Max Volumetric Speed @ ~85% Peak)
+## 5. Material Safe Limits (Max Volumetric Speed @ ~85% Peak)
 
 | Material | Nozzle Temp (Est.) | 0.4 mm ObXidian HF | 0.6 mm ObXidian HF | Notes |
 | :--- | :--- | :--- | :--- | :--- |
@@ -96,6 +109,6 @@ Create a dedicated filament profile (`Save As`) before starting. Perform the bui
 ## Repository Roadmap
 
 - [x] **0.4 mm E3D ObXidian HF:** Full calibration procedure & Creality Hyper PLA baseline
-- [ ] **0.6 mm E3D ObXidian HF:** Test results & verified baseline values
-- [ ] **Reference Photos (`/images`):** Visual examples of Flow Rate, PA Pattern & Retraction tests
-- [ ] **Slicer Profiles (`/profiles`):** Exported Creality Print `.json` filament & process profiles
+- [x] **Reference Photos (`/images`):** Visual examples of Flow Rate, PA Pattern & Retraction tests
+- [x] **Slicer Profiles (`/profiles`):** Exported Creality Print preset for 0.4 mm ObXidian HF
+- [ ] **0.6 mm E3D ObXidian HF:** Test results, photos & verified baseline values
