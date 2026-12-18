@@ -15,7 +15,7 @@ Before relying on automatic bed mesh compensation, mechanically leveling (trammi
 ### ⚠️ Mandatory Clearance Modification (Nozzle Wiper Collision)
 Before mounting the adapter or homing the printer, **trim/cut away a small notch at the rear right of the 3D-printed mount** (as shown in the photo below). Without this clearance cutout, the back of the adapter will collide with the K2 Plus rear nozzle wiper assembly during homing or rear-bed travel.
 
-![Trimmed rear clearance notch on the K2 Plus dial indicator adapter](../images/dial%20indicator-adapter-mod.jpg)
+<img src="../images/dial-indicator-adapter-mod.jpg" width="420" alt="Trimmed rear clearance notch on the K2 Plus dial indicator adapter">
 
 ---
 
