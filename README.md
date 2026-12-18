@@ -72,7 +72,7 @@ Create a dedicated filament profile (`Save As`) before starting. Perform the bui
 
 | Flow Rate Pass 1 (`-5` Selected) | Flow Rate Pass 2 (`-3` Selected → `0.90`) |
 | :---: | :---: |
-| <img src="images/04mm-flow-rate-pass1.jpg" width="320" alt="Flow Rate Pass 1"> | <img src="images/04mm-flow-rate-pass2.jpg" width="320" alt="Flow Rate Pass 2"> |
+| <img src="images/04mm-flow-rate-pass1.jpg" width="420" alt="Flow Rate Pass 1"> | <img src="images/04mm-flow-rate-pass2.jpg" width="420" alt="Flow Rate Pass 2"> |
 
 | Pressure Advance Pattern (`0.020` Selected) | Retraction Length Test (`0.5 mm` Selected) |
 | :---: | :---: |
