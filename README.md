@@ -76,8 +76,7 @@ Create a dedicated filament profile (`Save As`) before starting. Perform the bui
 
 | Pressure Advance Pattern (`0.020` Selected) | Retraction Length Test (`0.5 mm` Selected) |
 | :---: | :---: |
-| <img src="images/04mm-pressure-advance-pattern.jpg" width="380" alt="Pressure Advance Pattern"> | <img src="images/04mm-retraction-test.jpg" width="380" alt="Retraction Length Test"> |
-
+| <img src="images/04mm-pressure-advance-pattern.jpg" width="420" alt="Pressure Advance Pattern"> | <img src="images/04mm-retraction-test.jpg" width="420" alt="Retraction Length Test"> |
 
 ---
 
