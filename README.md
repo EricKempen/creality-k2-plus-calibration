@@ -7,6 +7,10 @@ A step-by-step hardware and slicer calibration workflow for the **Creality K2 Pl
 * **Slicer:** Creality Print (`v7.3.3.6441+`)
 * **Slicer Presets:** [Download Creality Print Profiles (`profiles/`)](profiles/)
 
+### 📚 Detailed Guides in This Repository
+* **[01 — Manual Bed Tramming with a Dial Indicator & Klipper Macro](docs/01-manual-bed-leveling.md)**
+* **[02 — Input Shaping Analysis & High-Flow Speed/Quality Settings](docs/02-input-shaping-and-speed.md)**
+
 ---
 
 ## ⚠️ Crucial Rule Before Starting Any Calibration Print
